@@ -115,7 +115,7 @@ export default function AddSchool() {
     }
   };
 
-  // ... rest of your existing code for states and cities ...
+  
 
   return (
     <div className={styles.container}>
@@ -149,9 +149,7 @@ export default function AddSchool() {
           <span className={styles.error}>{errors.address.message}</span>
         )}
 
-        {/* State and City fields... */}
-
-                {/* State Autocomplete */}
+        
         <div className={styles.autocompleteContainer}>
           <input
             {...register("state", { required: true })}
@@ -172,7 +170,7 @@ export default function AddSchool() {
           {errors.state && <span className={styles.error}>State is required</span>}
         </div>
 
-        {/* City Autocomplete */}
+        
         <div className={styles.autocompleteContainer}>
           <input
             {...register("city", { required: true })}
